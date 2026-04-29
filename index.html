@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achmad Irsyardd | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background: radial-gradient(circle at top left, #1a0000, #0d0d0d);
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    padding:15px;
+    text-align:center;
+    z-index:999;
+}
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+    font-size:14px;
+    opacity:0.7;
+}
+nav a:hover{opacity:1}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:120px 20px 60px;
+}
+
+header img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    border:4px solid red;
+    transition:.4s;
+}
+header img:hover{transform:scale(1.1)}
+
+h1{margin-top:15px;font-size:26px}
+p{opacity:0.7}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    border-radius:30px;
+    background:linear-gradient(45deg,red,#ff4d4d);
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+.btn:hover{transform:scale(1.1)}
+
+/* SECTION */
+section{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(12px);
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,0,0,0.4);
+}
+
+h2{
+    border-left:4px solid red;
+    padding-left:10px;
+    margin-bottom:10px;
+}
+
+/* ANIMASI */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    opacity:0.5;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#exp">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header class="fade">
+<img src="https://i.imgur.com/4Q1ZyYB.jpg">
+<h1>ACHMAD IRSYARDD AZZAM RITCHIE</h1>
+<p>Administrative Staff | Management Graduate</p>
+
+<a class="btn" href="https://wa.me/6287769315009">Hubungi Saya</a>
+</header>
+
+<section id="about" class="fade">
+<div class="card">
+<h2>Tentang Saya</h2>
+<p>Lulusan Manajemen yang memiliki kemampuan dalam administrasi, pengelolaan data, dan operasional kantor. Disiplin, teliti, dan siap bekerja profesional.</p>
+</div>
+</section>
+
+<section id="skills" class="fade">
+<div class="card">
+<h2>Keahlian</h2>
+<ul>
+<li>Administrasi Perkantoran</li>
+<li>Pengarsipan Dokumen</li>
+<li>Data Entry</li>
+<li>Microsoft Office</li>
+<li>Komunikasi & Teamwork</li>
+</ul>
+</div>
+</section>
+
+<section id="exp" class="fade">
+<div class="card">
+<h2>Pengalaman</h2>
+<p><b>CV Abraar Mandiri</b> – Staff Administrasi</p>
+<p><b>Secure Parking</b> – Operasional</p>
+<p><b>Jakarta Fair</b> – Sales Promotion</p>
+</div>
+</section>
+
+<section id="contact" class="fade">
+<div class="card">
+<h2>Kontak</h2>
+<p>Email: irsyadazzam2828@gmail.com</p>
+<p>Phone: 087769315009</p>
+<p>Jakarta</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Achmad Irsyardd</p>
+</footer>
+
+<script>
+const fadeElements=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+fadeElements.forEach(el=>{
+const top=el.getBoundingClientRect().top;
+if(top<window.innerHeight-50){
+el.classList.add('show');
+}
+});
+});
+</script>
+
+</body>
+</html>
